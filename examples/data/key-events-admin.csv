@@ -1,0 +1,5 @@
+Key event,Counting method,Marked as key event
+purchase,Once per event,2024-03-11
+Purchase,Once per event,2023-06-02
+begin_checkout,Once per event,2025-01-20
+generate_lead,Once per session,2024-03-11

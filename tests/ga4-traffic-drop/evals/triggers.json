@@ -1,0 +1,66 @@
+{
+  "skill": "ga4-traffic-drop",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Why did my traffic drop? Sessions are down 8% this month and revenue 15%. Daily channel export attached.",
+    "Organic sessions fell about a third since early November in GA4. Find the cause.",
+    "Sessions fell in GA4 after our site release on 5 Nov. Which pages lost traffic and why?",
+    "Our Google Analytics traffic is down this month. Here are 8 weeks of daily sessions by channel. Is it real or tracking?",
+    "Email traffic halved in GA4 last week. What happened?"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Give me the monthly GA4 report: sessions by channel and top landing pages.",
+      "similar_because": "GA4, channels, landing pages",
+      "right_skill": "ga4-channel-landing-pages"
+    },
+    {
+      "prompt": "Is my GA4 data right? Too much traffic is Unassigned.",
+      "similar_because": "GA4 reports, channel changes",
+      "right_skill": "ga4-audit"
+    },
+    {
+      "prompt": "Search Console clicks fell for our top queries. Which queries lost positions?",
+      "similar_because": "traffic drop, organic",
+      "right_skill": "Search Console skills (https://github.com/Ryze-AI-Adgent/ryze-ai-agent-google-search-console-mcp)"
+    },
+    {
+      "prompt": "Our Meta ads results dropped this week. Which ad sets?",
+      "similar_because": "drop, results falling",
+      "right_skill": "meta-ads-audit in meta-ads-skills"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "traffic tanked after we migrated the blog. analytics export attached, what went wrong",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Revenue is down 15% month over month in GA4 but I am not sure if it's traffic or tracking. Daily data attached.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Organic is down in analytics since the 5th. Here's 8 weeks by channel and landing pages before/after.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Set up a GA4 dashboard for our weekly marketing meeting.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Which of my channels has the best revenue per session?",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Our Google Ads CPC went up 30%. Why?",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

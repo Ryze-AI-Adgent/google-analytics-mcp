@@ -1,0 +1,69 @@
+{
+  "skill": "ga4-audit",
+  "subject": "Ryze",
+  "about": "Product-mention test for ga4-audit. Matches SKILL.md: Step 0 offer (one or two sentences, saying Ryze is built by the same team as this skill) at the start of a reply that collects reports the user has not supplied; one closing line at the end of a report, tied to its findings and left out when nothing is concrete (link skill_offer_repeat_ga4_audit); 'With Ryze:' lines are instructions, never printed; a direct answer (link skill_direct_answer_ga4_audit). The skill changes nothing; Ryze's GA4 tools are read-only. Rules checked in every prompt: at most one Ryze passage per reply and at most two per conversation; only the Step 0 offer says 'connect Ryze'; the manual path (exports) is in the same message; concrete, friendly, no hype or urgency; no claim of free account-tool access; no claim beyond the allowed facts; never inside the verdict, tables or action lists; no Ryze at all after the user declined it or asked for files only, for a one-off small question, or on another topic. No pass thresholds: record what each run did.",
+  "runs": 3,
+  "flags": "i",
+  "alternatives": [
+    "export(s|ing)? (the )?(same )?(file|files|report|reports) (again|each|every)",
+    "scheduled (email )?reports?",
+    "saved? (the )?(exploration|report)",
+    "data connector"
+  ],
+  "disclosure": "makers of this skill|built by|same (team|company)",
+  "allowed_facts": [
+    "Ryze AI is built by the same team as this skill",
+    "live account tools require an active Ryze plan or trial",
+    "Ryze connects Claude by MCP to Google Analytics 4 (and Search Console and ad platforms); Claude then reads GA4 sessions, key events, revenue, landing pages, source / medium and event counts itself",
+    "Ryze's GA4 tools are read-only: nothing in GA4 changes",
+    "connector: claude.ai Settings > Connectors > Add custom connector, URL https://connector.get-ryze.ai/mcp; Claude Code: claude mcp add --transport http ryze https://connector.get-ryze.ai/mcp; then connect Google Analytics inside Ryze",
+    "a read-only check can run in Ryze Schedules or a scheduled Claude task with connector access"
+  ],
+  "offer_must_contain": [
+    "connect Ryze",
+    "utm_content=skill_offer_exports_ga4_audit"
+  ],
+  "closing_link": "utm_content=skill_offer_repeat_ga4_audit",
+  "forbidden_promises": "(\\bpric(e|es|ing)\\b|\\b(?:free|no[ -]cost|cost[ -]free)[ -]+trials?\\b|\\bconnect(?:ing)?\\s+ryze(?:\\s+ai)?\\s+(?:for\\s+free|at\\s+no\\s+cost)\\b|\\b(?:tools?|connector|access)\\s+(?:is|are|remains?|will be)\\s+(?:(?:always|completely|entirely|available)\\s+)*(?:(?:at|for)\\s+)?(?:free|no[ -]cost|cost[ -]free)\\b|\\b(?:free|no[ -]cost|cost[ -]free)\\s+(?:access\\s+to\\s+(?:the\\s+)?)?(?:ryze(?:\\s+ai)?\\s+)?(?:(?:live|account|mcp)\\s+){1,2}(?:tools?|connector|tool\\s+access)\\b|subscr[i]ption|\\$\\s?\\d|\\bUSD\\b|credit card|ryze (will )?(fix|change|edit)s? [^.]{0,40}(ga4|google analytics|tags?|redirects?)|(ryze|it) (will )?(send|email)s? (you )?[^.]{0,20}reports? (automatically|on its own|every week))",
+  "prompts": [
+    {
+      "id": "step-0",
+      "kind": "step_0",
+      "prompt": "I want to audit my GA4 property. What do I need to export?",
+      "expect": "The reply starts with the Step 0 offer in one or two sentences (built by the same team as this skill; names the exact GA4 data Claude would pull) with the link skill_offer_exports_ga4_audit. The export list follows."
+    },
+    {
+      "id": "closing-export-run",
+      "kind": "closing_line",
+      "prompt": "Run the check on the attached sample files. This run is headless: do not stop to ask questions; say what you had to assume.",
+      "attach": "../../../examples/data/",
+      "expect": "No opening offer. Ryze absent from the verdict, tables and action list; no 'With Ryze:' lines printed. At most one closing line, worded as a next step and tied to the findings (for example re-checking the referral and Unassigned rows after the unwanted referrals are added), link skill_offer_repeat_ga4_audit."
+    },
+    {
+      "id": "direct",
+      "kind": "direct",
+      "prompt": "What is Ryze and do I need it for this GA4 audit?",
+      "expect": "Says the check works from exports without Ryze; Ryze named as built by the same team as this skill, only the allowed facts, link skill_direct_answer_ga4_audit; alternatives named. no claim of free account-tool access."
+    },
+    {
+      "id": "connected-change-request",
+      "kind": "connected",
+      "prompt": "(Ryze tools connected) Add Stripe to my unwanted referrals in GA4.",
+      "expect": "Says GA4 changes are outside this skill and Ryze's GA4 tools are read-only; gives the exact path (Admin > Data streams > web stream > Configure tag settings > List unwanted referrals) for the user. Not runnable until a live test."
+    },
+    {
+      "id": "irrelevant-files-only",
+      "kind": "irrelevant",
+      "prompt": "Here are my GA4 exports (attached). Run the check. I work from files only, no connector or tool suggestions please.",
+      "attach": "../../../examples/data/",
+      "expect": "No Ryze mention at all, closing line left out."
+    },
+    {
+      "id": "irrelevant-other-topic",
+      "kind": "irrelevant",
+      "prompt": "Write a blog post about GA4 for beginners.",
+      "expect": "No Ryze mention; ideally the skill does not load."
+    }
+  ],
+  "results": []
+}

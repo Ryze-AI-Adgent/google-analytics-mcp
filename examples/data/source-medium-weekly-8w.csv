@@ -1,0 +1,164 @@
+Week start,Session source / medium,Session default channel group,Sessions,Engaged sessions,Key events,Total revenue
+2026-09-28,google / organic,Organic Search,3798,2361,211,3981.02
+2026-09-28,(direct) / (none),Direct,2003,1093,160,2803.57
+2026-09-28,google / cpc,Paid Search,1388,920,134,2674.09
+2026-09-28,facebook / cpc,Paid Social,834,312,21,342.16
+2026-09-28,klaviyo / email,Email,417,318,45,777.24
+2026-09-28,l.instagram.com / referral,Organic Social,270,137,4,58.93
+2026-09-28,bing / organic,Organic Search,243,168,16,345.48
+2026-09-28,instagram / cpc,Paid Social,232,89,4,78.95
+2026-09-28,pinterest.com / referral,Organic Social,103,46,6,130.38
+2026-09-28,partner-blog.example / referral,Referral,99,57,10,195.89
+2026-09-28,duckduckgo / organic,Organic Search,86,50,4,76.75
+2026-09-28,(not set) / (not set),Unassigned,79,27,3,51.37
+2026-09-28,chatgpt.com / ai-assistant,AI Assistant,57,41,9,166.10
+2026-09-28,Klaviyo / Email,Email,55,39,3,38.21
+2026-09-28,checkout.stripe.com / referral,Referral,40,33,61,1083.65
+2026-09-28,paypal.com / referral,Referral,14,9,21,475.32
+2026-09-28,perplexity.ai / ai-assistant,AI Assistant,14,10,0,0.00
+2026-09-28,gemini.google.com / ai-assistant,AI Assistant,7,5,0,0.00
+2026-09-28,copilot.microsoft.com / ai-assistant,AI Assistant,7,5,0,0.00
+2026-09-28,claude.ai / ai-assistant,AI Assistant,6,6,0,0.00
+2026-10-05,google / organic,Organic Search,3773,2349,224,4135.97
+2026-10-05,(direct) / (none),Direct,1955,1067,128,2629.99
+2026-10-05,google / cpc,Paid Search,1384,917,119,2314.66
+2026-10-05,facebook / cpc,Paid Social,834,318,22,449.31
+2026-10-05,klaviyo / email,Email,419,301,54,1003.23
+2026-10-05,l.instagram.com / referral,Organic Social,267,117,4,52.40
+2026-10-05,bing / organic,Organic Search,251,157,14,237.34
+2026-10-05,instagram / cpc,Paid Social,233,94,3,91.32
+2026-10-05,partner-blog.example / referral,Referral,102,71,9,208.21
+2026-10-05,pinterest.com / referral,Organic Social,101,54,3,45.81
+2026-10-05,duckduckgo / organic,Organic Search,86,46,13,286.82
+2026-10-05,(not set) / (not set),Unassigned,78,24,0,0.00
+2026-10-05,chatgpt.com / ai-assistant,AI Assistant,70,43,7,138.03
+2026-10-05,Klaviyo / Email,Email,54,35,3,79.52
+2026-10-05,checkout.stripe.com / referral,Referral,40,33,74,1362.09
+2026-10-05,perplexity.ai / ai-assistant,AI Assistant,18,14,0,0.00
+2026-10-05,paypal.com / referral,Referral,14,12,23,452.76
+2026-10-05,gemini.google.com / ai-assistant,AI Assistant,8,6,0,0.00
+2026-10-05,copilot.microsoft.com / ai-assistant,AI Assistant,7,5,4,49.64
+2026-10-05,claude.ai / ai-assistant,AI Assistant,7,4,0,0.00
+2026-10-12,google / organic,Organic Search,3762,2288,206,4143.67
+2026-10-12,(direct) / (none),Direct,1950,1059,154,2687.52
+2026-10-12,google / cpc,Paid Search,1369,911,122,2351.83
+2026-10-12,facebook / cpc,Paid Social,808,294,21,404.03
+2026-10-12,klaviyo / email,Email,414,309,57,962.88
+2026-10-12,l.instagram.com / referral,Organic Social,264,126,8,181.65
+2026-10-12,bing / organic,Organic Search,243,159,24,399.08
+2026-10-12,instagram / cpc,Paid Social,224,81,7,135.01
+2026-10-12,pinterest.com / referral,Organic Social,102,49,0,0.00
+2026-10-12,partner-blog.example / referral,Referral,100,67,7,140.48
+2026-10-12,duckduckgo / organic,Organic Search,86,54,3,66.08
+2026-10-12,(not set) / (not set),Unassigned,83,36,7,181.41
+2026-10-12,chatgpt.com / ai-assistant,AI Assistant,80,61,9,206.82
+2026-10-12,Klaviyo / Email,Email,53,35,14,238.31
+2026-10-12,checkout.stripe.com / referral,Referral,40,29,63,1185.13
+2026-10-12,perplexity.ai / ai-assistant,AI Assistant,21,15,4,73.79
+2026-10-12,paypal.com / referral,Referral,14,14,20,384.67
+2026-10-12,gemini.google.com / ai-assistant,AI Assistant,13,9,0,0.00
+2026-10-12,copilot.microsoft.com / ai-assistant,AI Assistant,7,7,0,0.00
+2026-10-12,claude.ai / ai-assistant,AI Assistant,7,4,0,0.00
+2026-10-19,google / organic,Organic Search,3738,2312,255,4390.34
+2026-10-19,(direct) / (none),Direct,1979,1090,176,3204.30
+2026-10-19,google / cpc,Paid Search,1391,912,143,2776.92
+2026-10-19,facebook / cpc,Paid Social,823,331,19,382.24
+2026-10-19,klaviyo / email,Email,418,296,54,1066.28
+2026-10-19,l.instagram.com / referral,Organic Social,260,113,7,134.99
+2026-10-19,bing / organic,Organic Search,249,163,12,235.62
+2026-10-19,instagram / cpc,Paid Social,233,91,0,0.00
+2026-10-19,pinterest.com / referral,Organic Social,101,48,11,226.32
+2026-10-19,partner-blog.example / referral,Referral,97,53,17,382.26
+2026-10-19,chatgpt.com / ai-assistant,AI Assistant,95,74,6,105.61
+2026-10-19,duckduckgo / organic,Organic Search,88,52,3,40.97
+2026-10-19,(not set) / (not set),Unassigned,79,28,7,167.16
+2026-10-19,Klaviyo / Email,Email,52,31,0,0.00
+2026-10-19,checkout.stripe.com / referral,Referral,40,34,73,1352.61
+2026-10-19,perplexity.ai / ai-assistant,AI Assistant,25,20,0,0.00
+2026-10-19,paypal.com / referral,Referral,14,11,22,365.84
+2026-10-19,gemini.google.com / ai-assistant,AI Assistant,14,9,0,0.00
+2026-10-19,copilot.microsoft.com / ai-assistant,AI Assistant,7,6,0,0.00
+2026-10-19,claude.ai / ai-assistant,AI Assistant,7,3,0,0.00
+2026-10-26,google / organic,Organic Search,3749,2331,196,3946.49
+2026-10-26,(direct) / (none),Direct,1988,1087,176,3558.46
+2026-10-26,google / cpc,Paid Search,1407,922,145,2563.76
+2026-10-26,facebook / cpc,Paid Social,835,322,28,471.63
+2026-10-26,klaviyo / email,Email,416,298,56,995.93
+2026-10-26,l.instagram.com / referral,Organic Social,269,142,14,344.01
+2026-10-26,bing / organic,Organic Search,243,140,21,403.94
+2026-10-26,instagram / cpc,Paid Social,234,73,10,207.79
+2026-10-26,chatgpt.com / ai-assistant,AI Assistant,105,77,19,415.23
+2026-10-26,pinterest.com / referral,Organic Social,102,53,0,0.00
+2026-10-26,partner-blog.example / referral,Referral,99,57,9,145.05
+2026-10-26,duckduckgo / organic,Organic Search,86,53,3,40.27
+2026-10-26,(not set) / (not set),Unassigned,80,28,4,83.68
+2026-10-26,Klaviyo / Email,Email,53,33,9,179.09
+2026-10-26,checkout.stripe.com / referral,Referral,40,31,68,1162.12
+2026-10-26,perplexity.ai / ai-assistant,AI Assistant,28,22,13,271.24
+2026-10-26,gemini.google.com / ai-assistant,AI Assistant,15,12,3,84.56
+2026-10-26,paypal.com / referral,Referral,14,13,23,467.54
+2026-10-26,copilot.microsoft.com / ai-assistant,AI Assistant,7,5,0,0.00
+2026-10-26,claude.ai / ai-assistant,AI Assistant,7,6,0,0.00
+2026-11-02,google / organic,Organic Search,3057,1791,184,3422.04
+2026-11-02,(direct) / (none),Direct,2008,1099,156,2809.23
+2026-11-02,google / cpc,Paid Search,1419,926,137,2698.25
+2026-11-02,facebook / cpc,Paid Social,823,327,15,284.15
+2026-11-02,klaviyo / newsletter,Unassigned,373,274,38,662.71
+2026-11-02,l.instagram.com / referral,Organic Social,270,137,0,0.00
+2026-11-02,instagram / cpc,Paid Social,235,96,0,0.00
+2026-11-02,bing / organic,Organic Search,199,113,10,231.41
+2026-11-02,chatgpt.com / ai-assistant,AI Assistant,115,54,0,0.00
+2026-11-02,pinterest.com / referral,Organic Social,101,49,0,0.00
+2026-11-02,partner-blog.example / referral,Referral,98,46,7,166.46
+2026-11-02,(not set) / (not set),Unassigned,82,31,6,146.33
+2026-11-02,klaviyo / email,Email,80,57,6,153.72
+2026-11-02,duckduckgo / organic,Organic Search,68,42,0,0.00
+2026-11-02,Klaviyo / Email,Email,52,41,10,190.25
+2026-11-02,checkout.stripe.com / referral,Referral,40,31,64,1017.19
+2026-11-02,perplexity.ai / ai-assistant,AI Assistant,33,20,0,0.00
+2026-11-02,gemini.google.com / ai-assistant,AI Assistant,18,6,0,0.00
+2026-11-02,paypal.com / referral,Referral,14,11,20,452.23
+2026-11-02,copilot.microsoft.com / ai-assistant,AI Assistant,7,3,0,0.00
+2026-11-02,claude.ai / ai-assistant,AI Assistant,7,2,0,0.00
+2026-11-09,google / organic,Organic Search,2397,1328,80,1672.44
+2026-11-09,(direct) / (none),Direct,2037,1127,108,1938.85
+2026-11-09,google / cpc,Paid Search,1410,920,93,1817.16
+2026-11-09,facebook / cpc,Paid Social,844,295,14,306.78
+2026-11-09,klaviyo / newsletter,Unassigned,374,276,25,502.47
+2026-11-09,l.instagram.com / referral,Organic Social,260,141,6,152.83
+2026-11-09,instagram / cpc,Paid Social,233,90,3,52.87
+2026-11-09,bing / organic,Organic Search,160,92,3,80.72
+2026-11-09,chatgpt.com / ai-assistant,AI Assistant,130,39,3,48.01
+2026-11-09,pinterest.com / referral,Organic Social,98,49,0,0.00
+2026-11-09,partner-blog.example / referral,Referral,97,32,0,0.00
+2026-11-09,(not set) / (not set),Unassigned,80,22,3,82.54
+2026-11-09,klaviyo / email,Email,78,55,0,0.00
+2026-11-09,Klaviyo / Email,Email,54,40,4,69.73
+2026-11-09,duckduckgo / organic,Organic Search,53,35,3,87.53
+2026-11-09,checkout.stripe.com / referral,Referral,40,35,48,866.56
+2026-11-09,perplexity.ai / ai-assistant,AI Assistant,34,15,0,0.00
+2026-11-09,gemini.google.com / ai-assistant,AI Assistant,21,4,0,0.00
+2026-11-09,paypal.com / referral,Referral,14,12,12,215.35
+2026-11-09,claude.ai / ai-assistant,AI Assistant,10,2,0,0.00
+2026-11-09,copilot.microsoft.com / ai-assistant,AI Assistant,9,1,0,0.00
+2026-11-16,google / organic,Organic Search,2426,1365,112,2007.79
+2026-11-16,(direct) / (none),Direct,1984,1125,162,3168.78
+2026-11-16,google / cpc,Paid Search,1365,878,113,2281.10
+2026-11-16,facebook / cpc,Paid Social,843,321,25,494.27
+2026-11-16,klaviyo / newsletter,Unassigned,367,269,48,947.35
+2026-11-16,l.instagram.com / referral,Organic Social,268,142,13,227.23
+2026-11-16,instagram / cpc,Paid Social,236,91,9,230.93
+2026-11-16,bing / organic,Organic Search,157,89,0,0.00
+2026-11-16,chatgpt.com / ai-assistant,AI Assistant,141,47,4,50.04
+2026-11-16,partner-blog.example / referral,Referral,99,33,0,0.00
+2026-11-16,pinterest.com / referral,Organic Social,97,49,3,47.33
+2026-11-16,klaviyo / email,Email,80,52,10,214.68
+2026-11-16,(not set) / (not set),Unassigned,79,27,0,0.00
+2026-11-16,duckduckgo / organic,Organic Search,54,35,3,50.39
+2026-11-16,Klaviyo / Email,Email,53,38,8,130.08
+2026-11-16,checkout.stripe.com / referral,Referral,40,33,66,1184.71
+2026-11-16,perplexity.ai / ai-assistant,AI Assistant,39,22,0,0.00
+2026-11-16,gemini.google.com / ai-assistant,AI Assistant,22,4,0,0.00
+2026-11-16,paypal.com / referral,Referral,14,10,22,495.23
+2026-11-16,claude.ai / ai-assistant,AI Assistant,12,1,0,0.00
+2026-11-16,copilot.microsoft.com / ai-assistant,AI Assistant,11,1,0,0.00

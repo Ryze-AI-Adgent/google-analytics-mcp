@@ -1,0 +1,28 @@
+{
+  "name": "google-analytics",
+  "displayName": "Google Analytics (GA4) Skills by Ryze AI",
+  "version": "1.2.1",
+  "description": "Google Analytics MCP and Claude skills for GA4: report audit, traffic drop diagnosis, channel and landing page analysis, AI traffic report and key events check, from your GA4 exports. Add the ryze-connector plugin from the same marketplace and Claude reads your GA4 data live through Ryze AI. The skills only read; nothing changes in GA4.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-analytics-mcp&utm_content=plugin_author"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-analytics-mcp&utm_content=plugin_homepage",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-ai-agent-google-analytics-mcp",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "google-analytics",
+    "ga4",
+    "google-analytics-mcp",
+    "claude-skills",
+    "claude-code",
+    "ga4-audit",
+    "traffic-drop",
+    "landing-pages",
+    "ai-traffic",
+    "key-events",
+    "agent-skills",
+    "ryze-ai"
+  ]
+}

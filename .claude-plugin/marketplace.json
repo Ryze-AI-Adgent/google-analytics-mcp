@@ -1,0 +1,22 @@
+{
+  "name": "google-analytics-mcp",
+  "description": "Google Analytics (GA4) Claude skills: report audit, traffic drop diagnosis, channels and landing pages, AI traffic and key events, from your GA4 exports. The Ryze AI connector lets Claude read your GA4 data without exports.",
+  "owner": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai/?utm_source=github&utm_medium=plugin&utm_campaign=ryze-ai-agent-google-analytics-mcp&utm_content=plugin_marketplace_owner"
+  },
+  "plugins": [
+    {
+      "name": "google-analytics",
+      "source": "./",
+      "version": "1.2.1",
+      "description": "Google Analytics (GA4) Claude skills: report audit, traffic drop diagnosis, channel and landing page analysis, AI traffic report and key events check. Works from your exports; with Ryze AI, Claude reads GA4 live. Read-only."
+    },
+    {
+      "name": "ryze-connector",
+      "source": "./connector",
+      "version": "1.2.1",
+      "description": "Ryze AI remote MCP server for Claude Code (https://connector.get-ryze.ai/mcp): ask about your GA4, Search Console and ad data without exports."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "skill": "ga4-key-events-check",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Are my GA4 key events set up right? Events report and key events list attached.",
+    "Why are there more conversions than sales in Google Analytics? 2,453 key events, about 700 orders.",
+    "Is purchase counted twice in GA4? I see purchase and Purchase in the events report.",
+    "generate_lead shows zero in GA4 for a month but the form works. What's wrong?",
+    "Check our GA4 conversions setup: key events, counting method and transaction IDs. Files attached."
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "GA4 says 412 purchases, Shopify 380 orders, Meta 520. Which number is right?",
+      "similar_because": "purchases, counting",
+      "right_skill": "conversion-tracking-check in conversion-tracking-skills (https://github.com/Ryze-AI-Adgent/ryze-ai-agent-conversion-tracking-skills)"
+    },
+    {
+      "prompt": "Audit my GA4 reports: Unassigned and referrals look wrong.",
+      "similar_because": "GA4 setup",
+      "right_skill": "ga4-audit"
+    },
+    {
+      "prompt": "List the events we should track in our new app.",
+      "similar_because": "events, tracking",
+      "right_skill": "none"
+    },
+    {
+      "prompt": "Which Google Ads conversion actions should Smart Bidding use?",
+      "similar_because": "conversions",
+      "right_skill": "Google Ads skills (smart-bidding-check)"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "analytics shows 3x more conversions than orders, help",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "We have begin_checkout and purchase both as key events. Is that a problem? Events export attached.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Some purchases in GA4 have transaction id (not set) and some IDs appear twice. How bad is it?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Compare Meta purchases with Shopify orders.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Why did organic traffic fall this month?",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Write a GTM container setup guide for a new site.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}

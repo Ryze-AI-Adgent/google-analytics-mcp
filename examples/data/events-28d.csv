@@ -1,0 +1,13 @@
+Event name,Event count,Total users,Key events
+page_view,110657,27842,
+user_engagement,78531,20603,
+scroll,46404,15313,
+session_start,35696,27842,
+view_item,32840,11415,
+first_visit,19767,19767,
+add_to_cart,2869,1812,
+begin_checkout,1510,1298,1510
+add_payment_info,830,755,
+purchase,698,677,698
+sign_up,412,398,
+Purchase,245,237,245

@@ -1,0 +1,35 @@
+Landing page + query string,Date range,Sessions,Engaged sessions,Key events,Total revenue
+/,"Oct 26, 2026 - Nov 22, 2026",9372,5437,662,12220.72
+/,"Sep 28, 2026 - Oct 25, 2026",9209,5409,702,12318.98
+/products/linen-dress,"Oct 26, 2026 - Nov 22, 2026",5407,2620,215,4328.56
+/products/linen-dress,"Sep 28, 2026 - Oct 25, 2026",5320,2528,185,3925.52
+/products/linen-shirt,"Oct 26, 2026 - Nov 22, 2026",5279,3109,342,6517.31
+/products/linen-shirt,"Sep 28, 2026 - Oct 25, 2026",5175,3053,365,6975.62
+/collections/sale,"Oct 26, 2026 - Nov 22, 2026",3941,2331,231,4640.58
+/collections/sale,"Sep 28, 2026 - Oct 25, 2026",3875,2220,272,5079.74
+/collections/new-in,"Oct 26, 2026 - Nov 22, 2026",3919,2477,279,5477.93
+/collections/new-in,"Sep 28, 2026 - Oct 25, 2026",3835,2386,293,5838.08
+/blog/how-to-wash-linen,"Oct 26, 2026 - Nov 22, 2026",1469,648,66,1191.24
+/blog/how-to-wash-linen,"Sep 28, 2026 - Oct 25, 2026",2827,1748,207,3490.16
+/blog/linen-vs-cotton,"Oct 26, 2026 - Nov 22, 2026",1264,567,69,1287.12
+/blog/linen-vs-cotton,"Sep 28, 2026 - Oct 25, 2026",2352,1500,151,2687.78
+/products/wool-sweater,"Oct 26, 2026 - Nov 22, 2026",2079,1279,136,2780.37
+/products/wool-sweater,"Sep 28, 2026 - Oct 25, 2026",2062,1270,160,3061.76
+/blog/capsule-wardrobe-guide,"Oct 26, 2026 - Nov 22, 2026",843,397,33,660.15
+/blog/capsule-wardrobe-guide,"Sep 28, 2026 - Oct 25, 2026",1734,1048,113,2562.10
+/blog/summer-packing-list,"Oct 26, 2026 - Nov 22, 2026",441,220,19,388.63
+/blog/summer-packing-list,"Sep 28, 2026 - Oct 25, 2026",985,621,63,1232.70
+/pages/size-guide,"Oct 26, 2026 - Nov 22, 2026",866,549,39,784.67
+/pages/size-guide,"Sep 28, 2026 - Oct 25, 2026",833,543,57,1046.55
+(not set),"Oct 26, 2026 - Nov 22, 2026",379,154,28,649.22
+(not set),"Sep 28, 2026 - Oct 25, 2026",380,176,22,508.97
+/checkout/thank-you,"Oct 26, 2026 - Nov 22, 2026",216,176,323,5860.93
+/checkout/thank-you,"Sep 28, 2026 - Oct 25, 2026",216,175,357,6662.07
+/journal/capsule-wardrobe-guide,"Oct 26, 2026 - Nov 22, 2026",48,34,4,76.33
+/journal/capsule-wardrobe-guide,"Sep 28, 2026 - Oct 25, 2026",0,0,0,0.00
+/journal/how-to-wash-linen,"Oct 26, 2026 - Nov 22, 2026",77,50,7,134.75
+/journal/how-to-wash-linen,"Sep 28, 2026 - Oct 25, 2026",0,0,0,0.00
+/journal/linen-vs-cotton,"Oct 26, 2026 - Nov 22, 2026",64,37,0,0.00
+/journal/linen-vs-cotton,"Sep 28, 2026 - Oct 25, 2026",0,0,0,0.00
+/journal/summer-packing-list,"Oct 26, 2026 - Nov 22, 2026",32,18,0,0.00
+/journal/summer-packing-list,"Sep 28, 2026 - Oct 25, 2026",0,0,0,0.00

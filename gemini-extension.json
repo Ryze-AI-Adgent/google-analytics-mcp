@@ -1,0 +1,5 @@
+{
+  "name": "google-analytics-mcp",
+  "version": "1.2.1",
+  "description": "Google Analytics (GA4) agent skills: report audit, traffic drop diagnosis, channels and landing pages, AI traffic and key events check, from your GA4 exports. With Ryze AI, the agent reads GA4 live. Read-only."
+}

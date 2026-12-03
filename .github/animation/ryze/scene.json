@@ -1,0 +1,48 @@
+{
+  "id": "L17",
+  "title": "GA4 landing page comparison",
+  "prompt": "What changed on /guides?",
+  "left_title": "Skill alone",
+  "right_title": "Skill + Ryze AI",
+  "left_steps": [
+    "Export landing pages by channel",
+    "Repeat for the matching prior period",
+    "Attach both periods and ask for changes"
+  ],
+  "right_steps": [
+    "Connect the GA4 property in Ryze",
+    "Ask Claude for both reporting windows"
+  ],
+  "left_note": "Same property, channel and date-window length.",
+  "right_note": "Illustrative after setup. Same synthetic data shown.",
+  "right_kind": "documented",
+  "result_title": "Organic Search on /guides",
+  "rows": [
+    [
+      "Sessions",
+      "80 to 60"
+    ],
+    [
+      "Key events",
+      "8 to 12"
+    ],
+    [
+      "Key events per session",
+      "10% to 20%"
+    ]
+  ],
+  "evidence": "examples/offline-first-run.md; README.md; connector/README.md",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "sample.csv"
+  ],
+  "left_origin": "GA4 reporting exports",
+  "left_target": "Attach dates and channels",
+  "left_button": "Compare GA4 periods",
+  "right_actor": "Ryze AI · Google Analytics",
+  "right_state": "GA4 property connected in example",
+  "right_button": "Request both periods",
+  "right_progress": "Reading channel and page rows",
+  "right_done": "Report for /guides ready"
+}

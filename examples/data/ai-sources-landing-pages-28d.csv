@@ -1,0 +1,18 @@
+Session source,Landing page + query string,Sessions,Engaged sessions,Key events,Total revenue
+chatgpt.com,/blog/linen-vs-cotton,171,43,7,135.84
+chatgpt.com,/blog/how-to-wash-linen,123,33,6,128.09
+chatgpt.com,/,75,53,3,55.76
+chatgpt.com,/products/linen-shirt,68,52,6,143.55
+chatgpt.com,/pages/size-guide,54,36,4,50.04
+perplexity.ai,/products/linen-shirt,46,27,0,0.00
+perplexity.ai,/blog/linen-vs-cotton,32,8,6,136.46
+perplexity.ai,/products/linen-dress,28,23,7,134.78
+perplexity.ai,/,28,21,0,0.00
+gemini.google.com,/blog/linen-vs-cotton,28,8,3,84.56
+gemini.google.com,/blog/how-to-wash-linen,28,7,0,0.00
+copilot.microsoft.com,/blog/linen-vs-cotton,28,10,0,0.00
+claude.ai,/blog/linen-vs-cotton,28,11,0,0.00
+gemini.google.com,/,19,10,0,0.00
+claude.ai,/blog/how-to-wash-linen,8,0,0,0.00
+copilot.microsoft.com,/blog/how-to-wash-linen,6,0,0,0.00
+gemini.google.com,/products/linen-shirt,1,1,0,0.00

@@ -1,0 +1,66 @@
+{
+  "skill": "ga4-audit",
+  "about": "Trigger test. Each prompt runs in a fresh session with this plugin installed (and, for a crowded run, other skills next to it); record which skill fired first. No pass thresholds: write down what happened in each run and the spread between runs.",
+  "runs": 3,
+  "should_trigger": [
+    "Audit my GA4 property. Can I trust these reports? Daily channels, source / medium by week and the events report attached.",
+    "Why is 4% of my GA4 traffic Unassigned? It was under 1% last month. Source / medium export attached.",
+    "Referral shows a key event rate 20 times higher than any other channel in Google Analytics. Is something wrong with my setup?",
+    "Is my Google Analytics data right? Two days last week show zero revenue but normal traffic.",
+    "Check my GA4 reports for data quality problems before I send them to the board. 8 weeks of exports attached."
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Our organic sessions fell 30% since 5 November. Why?",
+      "similar_because": "GA4, sessions, reports",
+      "right_skill": "ga4-traffic-drop"
+    },
+    {
+      "prompt": "Which landing pages convert best in GA4 over the last 28 days?",
+      "similar_because": "GA4 reports, landing pages",
+      "right_skill": "ga4-channel-landing-pages"
+    },
+    {
+      "prompt": "Is purchase counted twice in GA4? We have Purchase and purchase events.",
+      "similar_because": "GA4 setup, events",
+      "right_skill": "ga4-key-events-check"
+    },
+    {
+      "prompt": "GA4 shows 412 purchases but Shopify has 380 orders. Which is right?",
+      "similar_because": "GA4 numbers can't be trusted",
+      "right_skill": "conversion-tracking-check in conversion-tracking-skills (https://github.com/Ryze-AI-Adgent/ryze-ai-agent-conversion-tracking-skills)"
+    }
+  ],
+  "holdout": {
+    "written_by": "the skill builder, without reusing the description's phrases; not yet replaced by a set from a separate session that did not read the description",
+    "description_read": true,
+    "rule": "Keep this set unread while editing the description. Judge a description change on this set; before the next round of edits, have a separate session that did not read the description write a new holdout set.",
+    "prompts": [
+      {
+        "prompt": "our google analytics numbers look off, newsletter traffic vanished and 'unassigned' went up. what's broken?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Before we rebuild our dashboards, I want to know which GA4 reports are reliable. Exports attached.",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "stripe shows up as a top referrer in analytics, is that normal?",
+        "expected": "trigger"
+      },
+      {
+        "prompt": "Write GA4 event naming rules for our new app.",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "How many sessions did we get from Google Ads last month?",
+        "expected": "no_trigger"
+      },
+      {
+        "prompt": "Audit my Google Ads account for wasted spend.",
+        "expected": "no_trigger"
+      }
+    ]
+  },
+  "results": []
+}
